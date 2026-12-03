@@ -2,3 +2,4 @@
 import Theorems.ChowlaMordell.A
 import Theorems.ChowlaMordell.B
 import Theorems.ChowlaMordell.Equiv
+import Theorems.ChowlaMordell.Proof

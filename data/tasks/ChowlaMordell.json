@@ -1,0 +1,14 @@
+{
+  "slug": "ChowlaMordell",
+  "issue": "TuriMath/chowla-mordell-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, Chowla–Mordell theorem (Chowla 1951, Mordell 1951); 1000+ list Q4991415",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["gaussSum_mul_gaussSum_eq_card", "star_gaussSum_eq", "gaussSum_sq", "gaussSum_inv_eq_conj", "AddChar.zmodChar_primitive_of_primitive_root", "IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton", "IsPrimitiveRoot.intermediateField_adjoin_isCyclotomicExtension", "Algebra.adjoin.powerBasis'", "PowerBasis.lift", "Polynomial.cyclotomic_eq_minpoly", "Polynomial.cyclotomic_mul_prime_eq_pow_of_not_dvd", "FiniteField.sum_pow_lt_card_sub_one", "descPochhammer_eval_eq_descFactorial", "legendreSym.eq_pow", "ZMod.pow_card_sub_one_eq_one"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "'If' direction: Mathlib's gaussSum_sq gives G^2 = ±p, so (G/|G|)^4 = 1. 'Only if' is Stickelberger-style and self-contained: G^2 = eps*p with eps = u^2 an algebraic integer in Z[xi], xi = zeta*theta of order p(p-1). A ring hom Z[xi] -> F_p[x]/(x^(p-1)) sends zeta to 1+x and chi to a^k; the image of G is sum a^k (1+x)^a with x-order exactly p-1-k (power sums over F_p), so G^2 in pZ[xi] forces 2k <= p-1; same for chi^-1 (k+k'=p-1) gives k=(p-1)/2, i.e. chi = Legendre mod the prime, then injectivity of the hom on (p-1)-th roots of unity gives equality. Hardest parts: constructing the ring hom (PowerBasis.lift with Phi_{p(p-1)} = Phi_{p-1}^(p-1) in char p) and putting eps in Z[xi] via the integral closure of cyclotomic fields."
+}
