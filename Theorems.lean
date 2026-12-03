@@ -1,1 +1,4 @@
 -- Every file under Theorems/ must be imported here, or `lake build` skips it (the gate checks this).
+import Theorems.ChowlaMordell.A
+import Theorems.ChowlaMordell.B
+import Theorems.ChowlaMordell.Equiv

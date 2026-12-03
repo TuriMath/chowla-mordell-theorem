@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+d958d31f5ddd8ea1987da63930f29f9606bc3559e7f1f39333092fbc96a570e4  Theorems/ChowlaMordell/A.lean
+e11a90b80dd0939a40725a2f4b63ae34c83113a698224ce855c1ee6e1c12c3a4  Theorems/ChowlaMordell/B.lean
+d24e9bffea9a8fce5689c428b6fb3d524fca3e3430c08ab5c98c59f14f724eec  Theorems/ChowlaMordell/Equiv.lean
